@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Importa o arquivo CSS -->
+  <link rel="stylesheet" href="./style.css">
+  <!-- Importa a fonte Roboto do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+  <title>CoffeLira</title>
+</head>
+
+<body>
+
+  <header class="header">
+    <section>
+      <!-- Logo -->
+      <a href="#" class="logo img">
+        <img src="./CAFELIRA (1).png" alt="logo img">
+        <div class="logo-text">Coffee Lira</div>
+      </a>
+
+
+      <nav class="navbar">
+        <a href="#">home</a>
+        <a href="#about">sobre</a>
+        <a href="#menu">menu</a>
+        <a href="#review">avaliações</a>
+        <a href="#address">endereço</a>
+      </nav>
+
+      <!-- Ícones de busca e carrinho -->
+      <div class="icons">
+        <div class="search-box">
+  <input type="text" id="searchInput" placeholder="Pesquisar café...">
+</div>
+        <img width="30" height="30" src="./icons8-carrinho-de-compras-30.png" alt="carrinho">
+      </div>
+    </section>
+  </header>
+
+  <!-- ================== HOME ================== -->
+  <div class="home-container">
+    <section id="home">
+      <div class="content">
+        <h3>O MELHOR CAFÉ DA REGIÃO, CAFÉLIRA TE ESPERA</h3>
+        <p>O café lira é extraído do interior de São Paulo, diretamente de São José dos Campos, da chácara Lira</p>
+        <a href="#" class="btn">FAÇA SEU PEDIDO E PEÇA AGORA</a>
+      </div>
+    </section>
+  </div>
+
+  
+  <section class="about" id="about">
+    <h2 class="title">Sobre-<span>nós</span></h2>
+    <div class="row">
+      <div class="container-image">
+        <img src="./image copy 12.png" alt="sobre-nós">
+      </div>
+      <div class="content">
+        <h3>O que faz nosso café tão especial</h3>
+        <p>O café lira é extraído no interior de São Paulo, diretamente da chácara Lira, escolhidos a dedo, grão por grão e torrado em nossos fornos profissionais, diretamente para sua xícara</p>
+        <p>Nosso café é de origem 100% arábica, contendo menos cafeína para garantir a saúde de todos</p>
+        <a href="#" class="btn">Saiba mais</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2 class="title"> Nosso <span>menu</span></h2>
+    <div class="box-container">
+
+      <!-- Cada item do menu -->
+      <div class="box">
+        <img src="./image.png" alt="item 1">
+        <h3>café coado</h3>
+        <div class="price"> R$8,00 <span> R$16,90</span></div>
+        <a href="#" class="btn"> adicionar ao carrinho</a>
+      </div>
+
+      <div class="box">
+        <img src="./image copy 12.png" alt="item 2">
+        <h3>café expresso</h3>
+        <div class="price"> R$5,00 <span> R$7,90</span></div>
+        <a href="#" class="btn"> adicionar ao carrinho</a>
+      </div>
+
+      <div class="box">
+        <img src="./image copy 5.png" alt="item 3">
+        <h3>café com leite da fazendinha</h3>
+        <div class="price"> R$12,90 <span> R$22,90</span></div>
+        <a href="#" class="btn"> adicionar ao carrinho</a>
+      </div>
+
+      <div class="box">
+        <img src="./image copy 6.png" alt="item 4">
+        <h3>café premium lira</h3>
+        <div class="price"> R$18,00 <span> R$25,90</span></div>
+       <a href="#" class="btn add-cart" data-name="Café premium Lira" data-price="18.00">
+  adicionar ao carrinho
+</a>
+
+      </div>
+
+      <div class="box">
+        <img src="./image copy 7.png" alt="item 5">
+        <h3>cappuccino</h3>
+        <div class="price"> R$9,00 <span> R$13,00</span></div>
+        <a href="#" class="btn"> adicionar ao carrinho</a>
+      </div>
+
+      <div class="box">
+        <img src="./image copy 8.png" alt="item 6">
+        <h3>coffee american</h3>
+        <div class="price"> R$12,90 <span> R$21,90</span></div>
+        <a href="#" class="btn"> adicionar ao carrinho</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2 class="title">Nossos <span>clientes</span></h2>
+    <div class="box-container">
+
+      <!-- Avaliação 1 -->
+      <div class="box">
+        <img src="./image copy 2.png" alt="cliente marcela">
+        <div class="stars">
+          <img src="./icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+        </div>
+        <h3>Marcela Masrscovits</h3>
+        <p>O café Lira é maravilhoso, o sabor do café é único, super indicaria para todos!</p>
+      </div>
+
+
+      <div class="box">
+        <img src="./image copy.png" alt="cliente Yago">
+        <div class="stars">
+          <img src="../icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+          <img src="../icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+        </div>
+        <h3>Yago Barretos</h3>
+        <p>Levei minha esposa para tomar café da manhã na cafeteria Lira, fomos muito bem recebidos. Atendimento incrível e cafés deliciosos!</p>
+      </div>
+
+      <!-- Avaliação 3 -->
+      <div class="box">
+        <img src="./image copy 3.png" alt="cliente Zyan">
+        <div class="stars">
+          <img src="./icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+          <img src="./icons8-estrela-50.png">
+        </div>
+        <h3>Zyan Misthubith</h3>
+        <p>O café é incrível, tem um aroma frutado inesquecível. Já sou cliente fixo!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== ENDEREÇO ================== -->
+  <section class="address" id="address">
+    <h2 class="title"> Nosso <span>Endereço</span></h2>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d468455.4089104681!2d-46.94881853146522!3d-23.467393434657925!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce7ddafb126ff3%3A0xf006f41549a48433!2sLira%20Padaria%20Artesanal!5e0!3m2!1spt-BR!2sbr!4v1758811488228!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+      </iframe>
+  
+  </section>
+
+  <!-- ================== FOOTER ================== -->
+  <footer class="footer">
+    <div class="share">
+      <!-- Ícone do Instagram -->
+      <a href="https://www.instagram.com/leticiafs_8/" target="_blank">
+        <img src="./icons8-círculo-do-instagram-30.png" alt="Instagram">
+      </a>
+      <!-- Botão estilizado -->
+      <a href="https://www.instagram.com/leticiafs_8/" target="_blank" class="btn">Instagram</a>
+    </div>
+    <p class="credit">© 2025 Coffee Lira - Todos os direitos reservados -  criados por Letícia Fernanda</p>
+  </footer>
+<script src="./script.js" defer></script>
+</body>
+</html>
